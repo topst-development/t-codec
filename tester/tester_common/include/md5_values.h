@@ -1,0 +1,112 @@
+/*******************************************************************************
+
+*   Copyright (c) Telechips Inc.
+*   TCC Version 1.0
+
+This source code contains confidential information of Telechips.
+
+Any unauthorized use without a written permission of Telechips including not
+limited to re-distribution in source or binary form is strictly prohibited.
+
+This source code is provided "AS IS" and nothing contained in this source code
+shall constitute any express or implied warranty of any kind, including without
+limitation, any warranty of merchantability, fitness for a particular purpose
+or non-infringement of any patent, copyright or other third party intellectual
+property right.
+No warranty is made, express or implied, regarding the information's accuracy,
+completeness, or performance.
+
+In no event shall Telechips be liable for any claim, damages or other
+liability arising from, out of or in connection with this source code or
+the use in the source code.
+
+This source code is provided subject to the terms of a Mutual Non-Disclosure
+Agreement between Telechips and Company.
+*
+*******************************************************************************/
+
+
+#ifndef MD5_VALUE_H
+#define MD5_VALUE_H
+
+
+const char *strDEC_H264QCIF_Expected_MD5Str_807x[2][10] =
+{
+	{"8e416bb364bb573c1ee314597c88a82d", "63a7fdc1748af1295e7ef5c12033e433", "6f92840638dc8e6657072a534c701daf", "82358c70af76c1fcfc53892cc9b47c57", "691c4f7c2b0aaebfd157350098c5c267", "17cf2fe756d38a5de785ae0eaab1e909", "2f9328ad6022915a39ac0697efb9ee14", "e5c9f97751969a78ef96c269c6ba3741", "f4b69c391eb72cfd384f799d38d35dea", "65fd2f270481b3336a2076aa1aaecd36"},
+	{"44a8ddea1cb0cff70682b279a345847e", "725a8bd8762edaef4949f8bfd53631f1", "b7a90f2b1283e55fe739a279a46bb356", "04b0ea55da5281b2858f0f2157c9855b", "8219f74ed945893843fa703cee2644de", "4bd76caadbe7c0e172a8d2d6b73a8dff", "ed9230a5b2d1bb50ca53c9407dacb186", "c2f1b3a6e38c43f00f103e843e31026d", "bb624650d70ef5311ef939d4620de557", "8b45ad78152939bef14b88568f498815"},
+};
+
+const char *strDEC_H264QCIF_Expected_MD5Str_897x[2][10] =
+{
+	{"0", "63a7fdc1748af1295e7ef5c12033e433", "6f92840638dc8e6657072a534c701daf", "82358c70af76c1fcfc53892cc9b47c57", "691c4f7c2b0aaebfd157350098c5c267", "17cf2fe756d38a5de785ae0eaab1e909", "2f9328ad6022915a39ac0697efb9ee14", "e5c9f97751969a78ef96c269c6ba3741", "f4b69c391eb72cfd384f799d38d35dea", "65fd2f270481b3336a2076aa1aaecd36"},
+	{"0", "44a8ddea1cb0cff70682b279a345847e", "725a8bd8762edaef4949f8bfd53631f1", "b7a90f2b1283e55fe739a279a46bb356", "04b0ea55da5281b2858f0f2157c9855b", "8219f74ed945893843fa703cee2644de", "4bd76caadbe7c0e172a8d2d6b73a8dff", "ed9230a5b2d1bb50ca53c9407dacb186", "c2f1b3a6e38c43f00f103e843e31026d", "8b45ad78152939bef14b88568f498815"},
+};
+
+const char *strDEC_H264QCIF_Expected_MD5Str[2][10] =
+{
+	{"0", "63a7fdc1748af1295e7ef5c12033e433", "6f92840638dc8e6657072a534c701daf", "82358c70af76c1fcfc53892cc9b47c57", "691c4f7c2b0aaebfd157350098c5c267", "17cf2fe756d38a5de785ae0eaab1e909", "2f9328ad6022915a39ac0697efb9ee14", "e5c9f97751969a78ef96c269c6ba3741", "f4b69c391eb72cfd384f799d38d35dea", "65fd2f270481b3336a2076aa1aaecd36"},
+	{"0", "44a8ddea1cb0cff70682b279a345847e", "725a8bd8762edaef4949f8bfd53631f1", "b7a90f2b1283e55fe739a279a46bb356", "04b0ea55da5281b2858f0f2157c9855b", "8219f74ed945893843fa703cee2644de", "4bd76caadbe7c0e172a8d2d6b73a8dff", "ed9230a5b2d1bb50ca53c9407dacb186", "c2f1b3a6e38c43f00f103e843e31026d", "8b45ad78152939bef14b88568f498815"},
+};
+
+const char *strDEC_H264FHD_Expected_MD5Str_897x[2][10] =
+{
+	{"3aac9cf83e5f91bbe3974c5463e98d8f", "da091e7575eea3bed9e37cb8ae9b1315", "8bd56a2419535298fcc02744b2aa9844", "320071e0310e2d3b088cf670eb59e9b3", "25a098e1449782b21949ea35a0cdfbe1", "955b172cc83bda2b74620705a64ddcd9", "9bbee12ee2b6a2e31b430c8022b97433", "660e6036ea61bc9fe63d016bbb9920d9", "3a352d6cbaeeadaae396f4b28bd1b757", "65fd2f270481b3336a2076aa1aaecd36"},
+	{"c695d5bc185e436fc20a0c3b4eab4cd6", "e7afe7c81e1beb7114cbf7a3917d4bb1", "c80748d2842524a7b66bf2113eae2a7f", "58e34c50e37eca2959a3c743ecc2f8dd", "80bba31a0765ed45259cfae714cd4882", "08afdaf36346681ad715514a5e75a9a0", "a8cfb0306629baff5e7736080e148eea", "502e7a44781c10573f59511b2cfc5489", "855985c8d58d324cb6f1ae5b6ea66284", "8b45ad78152939bef14b88568f498815"},
+};
+
+const char *strDEC_H264FHD_Expected_MD5Str_802x[2][10] =
+{
+	{"3aac9cf83e5f91bbe3974c5463e98d8f", "da091e7575eea3bed9e37cb8ae9b1315", "8bd56a2419535298fcc02744b2aa9844", "320071e0310e2d3b088cf670eb59e9b3", "25a098e1449782b21949ea35a0cdfbe1", "955b172cc83bda2b74620705a64ddcd9", "9bbee12ee2b6a2e31b430c8022b97433", "660e6036ea61bc9fe63d016bbb9920d9", "3a352d6cbaeeadaae396f4b28bd1b757", "65fd2f270481b3336a2076aa1aaecd36"},
+	{"c695d5bc185e436fc20a0c3b4eab4cd6", "e7afe7c81e1beb7114cbf7a3917d4bb1", "c80748d2842524a7b66bf2113eae2a7f", "58e34c50e37eca2959a3c743ecc2f8dd", "80bba31a0765ed45259cfae714cd4882", "08afdaf36346681ad715514a5e75a9a0", "a8cfb0306629baff5e7736080e148eea", "502e7a44781c10573f59511b2cfc5489", "855985c8d58d324cb6f1ae5b6ea66284", "8b45ad78152939bef14b88568f498815"},
+};
+
+const char *strDEC_H264FHD_Expected_MD5Str[2][10] =
+{
+	{"3aac9cf83e5f91bbe3974c5463e98d8f", "da091e7575eea3bed9e37cb8ae9b1315", "8bd56a2419535298fcc02744b2aa9844", "320071e0310e2d3b088cf670eb59e9b3", "25a098e1449782b21949ea35a0cdfbe1", "955b172cc83bda2b74620705a64ddcd9", "9bbee12ee2b6a2e31b430c8022b97433", "660e6036ea61bc9fe63d016bbb9920d9", "3a352d6cbaeeadaae396f4b28bd1b757", "65fd2f270481b3336a2076aa1aaecd36"},
+	{"c695d5bc185e436fc20a0c3b4eab4cd6", "e7afe7c81e1beb7114cbf7a3917d4bb1", "c80748d2842524a7b66bf2113eae2a7f", "58e34c50e37eca2959a3c743ecc2f8dd", "80bba31a0765ed45259cfae714cd4882", "08afdaf36346681ad715514a5e75a9a0", "a8cfb0306629baff5e7736080e148eea", "502e7a44781c10573f59511b2cfc5489", "855985c8d58d324cb6f1ae5b6ea66284", "8b45ad78152939bef14b88568f498815"},
+};
+
+const char *strDEC_H265UHD_Expected_MD5Str_803x[2][10] =
+{
+	{"5f3396145625376eb74e7b26ae068334", "6bbd81d3404dad2c8aec0e48c6667769", "baceccdb3a8951262fab7740b4d0e61e", "c0bf877e45dc8c36d5beb48df34fc71f", "e00172b90f36bb3d082b0d07ecc7f951", "2456230d5b99f54a18aa0c0c0a1f8f3b", "3a9c62696db7f470d39a3c01be131c29", "3ca0377622c8d45a92d99afc6e0ec82a", "0666ca7cd78bab87ce996d77f98db3bb", "ad48e819e6680ae7165dfe30f4786f54"},
+	{"d41d8cd98f00b204e9800998ecf8427e", "edd85d252ccf77a55558ad9019bd2273", "5b919ec22d89c5d15b827e5c6e42a41b", "1e9518f1afd3bfa72b6b34d7f1355fa6", "256aabaca349363656f67af8f5c4f61f", "1f27cbf6ccb4ce81db0ceb781571880c", "3d01ec7eca38315b4bde584146328136", "77c438e6ac1a86615fc660811f861dbd", "74f24699b08feba75a852cb0a217905c", "f51bec00f17f3da1b917206df0541b2e"},
+};
+
+const char *strDEC_H265UHD_Expected_MD5Str[2][10] =
+{
+	{"5f3396145625376eb74e7b26ae068334", "6bbd81d3404dad2c8aec0e48c6667769", "baceccdb3a8951262fab7740b4d0e61e", "c0bf877e45dc8c36d5beb48df34fc71f", "e00172b90f36bb3d082b0d07ecc7f951", "2456230d5b99f54a18aa0c0c0a1f8f3b", "3a9c62696db7f470d39a3c01be131c29", "3ca0377622c8d45a92d99afc6e0ec82a", "0666ca7cd78bab87ce996d77f98db3bb", "ad48e819e6680ae7165dfe30f4786f54"},
+	{"edd85d252ccf77a55558ad9019bd2273", "5b919ec22d89c5d15b827e5c6e42a41b", "1e9518f1afd3bfa72b6b34d7f1355fa6", "256aabaca349363656f67af8f5c4f61f", "1f27cbf6ccb4ce81db0ceb781571880c", "3d01ec7eca38315b4bde584146328136", "77c438e6ac1a86615fc660811f861dbd", "74f24699b08feba75a852cb0a217905c", "f51bec00f17f3da1b917206df0541b2e", "1e833d1f61b26c11487f10b14df4ee22"},
+};
+
+const char *strDEC_H265FHD_Expected_MD5Str_897x[2][10] =
+{
+	{"2c046c95c6b1552e0bea144b176424d5", "4dca37639a26ac3897bc434f4a0deaab", "82b76c3b4023da1fe77844f5b3cfac5e", "6fec7d8e128961ff5ea49fb0b4b4039c", "a7e03670340d507b07d841b0000f70b3", "c8a23112f7fe80c27019b8edcd7bedcc", "50aebd8760512cd00ed23d9f73dce19d", "e8a8795a399817b6022110cb1928b6b8", "8e905b9ef92a738b5829dbede32b8edc", "59ddd2c539efd0d03610b65dc92fc17d"},
+	{"d76dca51257b883c56be3f5edd3e2970", "c50fe4e2a0ab80aaab007ff9f28d487c", "c50fe4e2a0ab80aaab007ff9f28d487c", "94de6b1d798acbbf4d47c5ad933f8e36", "4d96c9e0752ae78eca7b5d0763ae29ee", "e4c27b760e5b8c01187fa62bd1e58df3", "4d48078fbe7fe54974ae77ea3f2942ea", "6beed37c7bc24cd0a5b30d09718252c7", "7202fe8e768119eadb0722c8c037382b", "0c207733eb466cf25c622c93eb07cc68"},
+};
+
+const char *strDEC_H265FHD_Expected_MD5Str_803x[2][10] =
+{
+	{"2c046c95c6b1552e0bea144b176424d5", "4dca37639a26ac3897bc434f4a0deaab", "82b76c3b4023da1fe77844f5b3cfac5e", "6fec7d8e128961ff5ea49fb0b4b4039c", "a7e03670340d507b07d841b0000f70b3", "c8a23112f7fe80c27019b8edcd7bedcc", "50aebd8760512cd00ed23d9f73dce19d", "e8a8795a399817b6022110cb1928b6b8", "8e905b9ef92a738b5829dbede32b8edc", "59ddd2c539efd0d03610b65dc92fc17d"},
+	{"8c9982c95c3e87d69f598fcacb36002d", "c50fe4e2a0ab80aaab007ff9f28d487c", "375d23cbc9362e71ed252c24c8c6a5f3", "2fb93b6ed6c64627fc878641934da719", "8594617a793e3300ea4722d49cf40c65", "31264052a5acd16d2eaab8b5b3b83180", "3d02976b4718bc1e900432b5e06e6a03", "6b9e5c0bd03172fce9e4d10c6765513f", "3903c330914859342e32dd3226917267", "4955882cda0d86913c00bd9d729b1211"},
+};
+
+const char *strDEC_H265FHD_Expected_MD5Str_803x_k4[2][10] =
+{
+	{"2c046c95c6b1552e0bea144b176424d5", "4dca37639a26ac3897bc434f4a0deaab", "82b76c3b4023da1fe77844f5b3cfac5e", "6fec7d8e128961ff5ea49fb0b4b4039c", "a7e03670340d507b07d841b0000f70b3", "c8a23112f7fe80c27019b8edcd7bedcc", "50aebd8760512cd00ed23d9f73dce19d", "e8a8795a399817b6022110cb1928b6b8", "8e905b9ef92a738b5829dbede32b8edc", "59ddd2c539efd0d03610b65dc92fc17d"},
+	{"d76dca51257b883c56be3f5edd3e2970", "c50fe4e2a0ab80aaab007ff9f28d487c", "c50fe4e2a0ab80aaab007ff9f28d487c", "2fb93b6ed6c64627fc878641934da719", "8594617a793e3300ea4722d49cf40c65", "31264052a5acd16d2eaab8b5b3b83180", "3d02976b4718bc1e900432b5e06e6a03", "6b9e5c0bd03172fce9e4d10c6765513f", "3903c330914859342e32dd3226917267", "4955882cda0d86913c00bd9d729b1211"},
+};
+
+const char *strDEC_H265FHD_Expected_MD5Str[2][10] =
+{
+	{"2c046c95c6b1552e0bea144b176424d5", "4dca37639a26ac3897bc434f4a0deaab", "82b76c3b4023da1fe77844f5b3cfac5e", "6fec7d8e128961ff5ea49fb0b4b4039c", "a7e03670340d507b07d841b0000f70b3", "c8a23112f7fe80c27019b8edcd7bedcc", "50aebd8760512cd00ed23d9f73dce19d", "e8a8795a399817b6022110cb1928b6b8", "8e905b9ef92a738b5829dbede32b8edc", "59ddd2c539efd0d03610b65dc92fc17d"},
+	{"d76dca51257b883c56be3f5edd3e2970", "c50fe4e2a0ab80aaab007ff9f28d487c", "94de6b1d798acbbf4d47c5ad933f8e36", "4d96c9e0752ae78eca7b5d0763ae29ee", "e4c27b760e5b8c01187fa62bd1e58df3", "4d48078fbe7fe54974ae77ea3f2942ea", "6beed37c7bc24cd0a5b30d09718252c7", "7202fe8e768119eadb0722c8c037382b", "0c207733eb466cf25c622c93eb07cc68", "161a92db5d3ca49677a49ed79813cbf4"},
+};
+
+const char *strDEC_JPEGFHD_Expected_MD5Str[2][1] =
+{
+	{"d3255768a78de8b1436800cb365ca2e0"},
+	{"df21e5982d60c1ba4e88f9d0b51ba2ec"},
+};
+
+
+#endif	// MD5_VALUE_H

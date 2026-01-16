@@ -1,0 +1,141 @@
+##########################################
+# Board Definition
+##########################################
+set(VPU_LEGACY_ON OFF)
+set(VPU_V3_ON ON)
+set(CSV_REPORT_ON OFF)
+set(T_TEST_ON OFF)
+set(DECODER_ON ON)
+set(ENCODER_ON ON)
+
+if(DEFINED USE_VPU_LEGACY)
+	if(${USE_VPU_LEGACY} STREQUAL "enable")
+		set(VPU_LEGACY_ON ON)
+		set(VPU_V3_ON OFF)
+	else()
+		set(VPU_LEGACY_ON OFF)
+		set(VPU_V3_ON ON)
+	endif()
+endif()
+
+if(DEFINED GET_CSV_REPORT)
+	if(${GET_CSV_REPORT} STREQUAL "enable")
+		set(CSV_REPORT_ON ON)
+	endif()
+endif()
+
+if(DEFINED USE_T_TEST)
+	if(${USE_T_TEST} STREQUAL "enable")
+		set(T_TEST_ON ON)
+	endif()
+endif()
+
+if(DEFINED USE_DECODER)
+	if(${USE_DECODER} STREQUAL "enable")
+		set(DECODER_ON ON)
+	endif()
+endif()
+
+if(DEFINED USE_ENCODER)
+	if(${USE_ENCODER} STREQUAL "enable")
+		set(ENCODER_ON ON)
+	endif()
+endif()
+
+if(DEFINED LINUX_KERNEL_VERSION)
+    string(REGEX MATCH "^4\\.[0-9]+" ISKERNEL_V4 ${LINUX_KERNEL_VERSION})
+
+    if(ISKERNEL_V4)
+        add_definitions(-DKERNEL_V4_INCLUDE)
+    endif()
+endif()
+
+if(${CHIPSET} STREQUAL "tcc803x")
+	set(DECODER_ON ON)
+if(T_TEST_ON)
+	set(ENCODER_ON OFF)
+endif()
+
+	add_definitions(-DTCC_803X_INCLUDE)
+
+	add_definitions(-DTCC_VPU_C7_INCLUDE)
+	add_definitions(-DTCC_HEVC_INCLUDE)
+	add_definitions(-DTCC_JPU_C6_INCLUDE)
+	add_definitions(-DUSE_COMMON_KERNEL_LOCATION)
+elseif(${CHIPSET} STREQUAL "tcc805x")
+	add_definitions(-DTCC_805X_INCLUDE)
+
+	add_definitions(-DTCC_JPU_C6_INCLUDE)
+	add_definitions(-DTCC_VPU_C7_INCLUDE)
+	add_definitions(-DTCC_VPU_4K_D2_INCLUDE)
+	add_definitions(-DTCC_VPU_4K_E1_INCLUDE)
+	add_definitions(-DUSE_COMMON_KERNEL_LOCATION)
+elseif(${CHIPSET} STREQUAL "tcc807x")
+	add_definitions(-DTCC_807X_INCLUDE)
+
+	add_definitions(-DTCC_JPU_C6_INCLUDE)
+	add_definitions(-DTCC_VPU_C7_INCLUDE)
+	add_definitions(-DTCC_VPU_4K_D2_INCLUDE)
+	add_definitions(-DTCC_VPU_4K_E1_INCLUDE)
+	add_definitions(-DUSE_COMMON_KERNEL_LOCATION)
+elseif(${CHIPSET} STREQUAL "tcc897x")
+if(T_TEST_ON)
+	set(ENCODER_ON OFF)
+endif()
+
+	add_definitions(-DTCC_897X_INCLUDE)
+
+	add_definitions(-DTCC_JPU_C6_INCLUDE)
+	add_definitions(-DTCC_VPU_D6_INCLUDE)
+	add_definitions(-DTCC_HEVC_INCLUDE)
+	add_definitions(-DUSE_COMMON_KERNEL_LOCATION)
+elseif(${CHIPSET} STREQUAL "tcc802x")
+	set(VPU_LEGACY_ON ON)
+	set(VPU_V3_ON OFF)
+
+	add_definitions(-DTCC_802X_INCLUDE)
+
+	add_definitions(-DTCC_JPU_C6_INCLUDE)
+	add_definitions(-DTCC_VPU_C7_INCLUDE)
+	add_definitions(-DUSE_COMMON_KERNEL_LOCATION)
+elseif(${CHIPSET} STREQUAL "tcc750x")
+	set(VPU_LEGACY_ON ON)
+	set(VPU_V3_ON OFF)
+	set(DECODER_ON OFF)
+
+	add_definitions(-DTCC_750X_INCLUDE)
+	add_definitions(-DTCC_VPU_4K_E1_INCLUDE)
+	add_definitions(-DUSE_COMMON_KERNEL_LOCATION)
+else()
+	message("compile_definition.cmake: Error unsupported chipset ${CHIPSET}")
+
+	set(VPU_LEGACY_ON OFF)
+	set(VPU_V3_ON OFF)
+
+	set(DECODER_ON OFF)
+	set(ENCODER_ON OFF)
+endif()
+
+if(${SUPPORT_4K_VIDEO} STREQUAL "enable")
+	add_definitions(-DSUPPORT_4K_VIDEO)
+endif()
+
+if(VPU_LEGACY_ON)
+	add_definitions(-DTCC_VPU_LEGACY_INCLUDE)
+endif()
+
+if(VPU_V3_ON)
+	add_definitions(-DTCC_VPU_V3_INCLUDE)
+endif()
+
+if(DEFINED WMV78DEC )
+	if(${WMV78DEC} STREQUAL "enable")
+		add_definitions(-DINCLUDE_WMV78_DEC)
+	endif()
+endif()
+
+if(DEFINED WMV9DEC )
+	if(${WMV9DEC} STREQUAL "enable")
+		add_definitions(-DINCLUDE_WMV9_DEC)
+	endif()
+endif()
